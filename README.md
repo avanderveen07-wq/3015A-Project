@@ -1,6 +1,6 @@
 # Retirement Simulation Project
 ECON 3015A | Programming for Economics and Analytics
-Cal Poly | Fall 2026
+Cal Poly SLO | Fall 2026
 ## Project Overview
 My research question is: How much more money does someone need to save to get through unfavorable market returns, and what happens to a retirement spending plan if the portfolio loses 20% in year 1, 7, or 15? This matters to me because I think about my parents' retirement and my own. Someone can reach a savings goal and still face a bad year right after retiring. I wanted to see what the same spending plan could survive and where it might fall short.
 ## Data and Methodology
