@@ -1,4 +1,4 @@
-# Project Title
+# Retirement Simulation Project
 ECON 3015A | Programming for Economics and Analytics
 Cal Poly | Fall 2026
 ## Project Overview
