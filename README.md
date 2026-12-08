@@ -36,7 +36,7 @@ I think these results are useful, but they cannot predict what will happen to so
 
 If I continued this project, I would try different loss sizes and retirement lengths to see how much the results change.
 ## Project Resources
-- [My Jupyter Notebook](https://github.com/avanderveen07-wq/3015A-Project/blob/main/Final-Deliverables.ipynb)
+- [My Jupyter Notebook](https://github.com/avanderveen07-wq/3015A-Project/blob/main/Final%20Deliverables.ipynb)
 - [Original Safe Withdrawal Rate Project](https://github.com/druce/swr)
 - [Historical Return Data](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html)
 - [BLS Inflation Data](https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202312.pdf)
