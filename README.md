@@ -15,7 +15,7 @@ For $50,000 in first-year spending, moving from an 80% historical success requir
 | At least 80% | 5.9% | $847,458 |
 | 100% | 4.2% | $1,190,476 |
 
-![Historical success by withdrawal rate](withdrawal-rates.png)
+![Historical success by withdrawal rate](withdrawalrates.png)
 
 For the loss tests, I used $1 million and a 4% initial withdrawal, or $40,000. Most retirement periods still succeeded, but replacing one year's return with a 20% loss caused some periods to fail.
 
@@ -26,7 +26,7 @@ For the loss tests, I used $1 million and a 4% initial withdrawal, or $40,000. M
 | Loss in year 7 | 23 of 27 | 85.2% |
 | Loss in year 15 | 24 of 27 | 88.9% |
 
-![Successful retirement periods by loss scenario](loss-timing.png)
+![Successful retirement periods by loss scenario](losstiming.png)
 
 Years 1 and 7 had the same success count, while year 15 had one more successful period. Each test replaces a different historical return, so the comparison does not measure timing alone.
 ## Conclusions and Limitations
